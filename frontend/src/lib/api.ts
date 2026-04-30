@@ -1,8 +1,7 @@
 import { AnalysisResponse, DashboardResponse, Question, SessionCreate } from "./types";
 
 const API_BASE =
-  process.env.NEXT_PUBLIC_API_BASE_URL?.replace(/\/$/, "") ??
-  "http://localhost:8000";
+  process.env.NEXT_PUBLIC_API_BASE_URL?.replace(/\/$/, "") ?? "";
 
 async function getErrorMessage(response: Response, fallback: string): Promise<string> {
   try {
